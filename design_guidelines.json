@@ -1,0 +1,329 @@
+{
+  "project_name": "LearnMate AI",
+  "archetype": "Educational SaaS with Clean Indigo/Sky/Violet Precision",
+  "theme": "light_primary_with_dark_support",
+  "colors": {
+    "palette_notes": "Crisp white background with light sky blue (#0284C7 / #E0F2FE), royal indigo (#4F46E5), and subtle educational purple accents (#7C3AED / #F3E8FF). Meets strict APCA / WCAG AA 4.5:1+ contrast on all text surfaces.",
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569",
+        "roles": {
+          "link": "#4338CA",
+          "error": "#DC2626",
+          "success": "#16A34A",
+          "warning": "#D97706",
+          "info": "#0284C7"
+        }
+      },
+      {
+        "name": "sidebar",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "active_item_bg": "#EEF2FF",
+          "active_item_text": "#4338CA",
+          "active_item_icon": "#4F46E5",
+          "badge_bg": "#F1F5F9",
+          "badge_text": "#475569"
+        }
+      },
+      {
+        "name": "panel_white",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "border": "#E2E8F0",
+          "link": "#4338CA",
+          "error": "#DC2626",
+          "success": "#16A34A"
+        }
+      },
+      {
+        "name": "card_stat_blue",
+        "kind": "solid",
+        "bg": "#F0F9FF",
+        "on_bg": "#0369A1",
+        "on_bg_muted": "#075985",
+        "roles": {
+          "icon_bg": "#E0F2FE",
+          "icon_fg": "#0284C7"
+        }
+      },
+      {
+        "name": "card_stat_purple",
+        "kind": "solid",
+        "bg": "#FAF5FF",
+        "on_bg": "#6B21A8",
+        "on_bg_muted": "#581C87",
+        "roles": {
+          "icon_bg": "#F3E8FF",
+          "icon_fg": "#7C3AED"
+        }
+      },
+      {
+        "name": "card_stat_indigo",
+        "kind": "solid",
+        "bg": "#EEF2FF",
+        "on_bg": "#3730A3",
+        "on_bg_muted": "#312E81",
+        "roles": {
+          "icon_bg": "#E0E7FF",
+          "icon_fg": "#4F46E5"
+        }
+      },
+      {
+        "name": "card_stat_emerald",
+        "kind": "solid",
+        "bg": "#F0FDF4",
+        "on_bg": "#166534",
+        "on_bg_muted": "#14532D",
+        "roles": {
+          "icon_bg": "#DCFCE7",
+          "icon_fg": "#16A34A"
+        }
+      },
+      {
+        "name": "preview_banner_indigo",
+        "kind": "solid",
+        "bg": "#4F46E5",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#E0E7FF",
+        "roles": {
+          "badge_bg": "#6366F1",
+          "badge_text": "#FFFFFF",
+          "button_bg": "#FFFFFF",
+          "button_text": "#4338CA"
+        }
+      },
+      {
+        "name": "auth_left_panel",
+        "kind": "solid",
+        "bg": "#1E1B4B",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#CBD5E1",
+        "roles": {
+          "accent_pill_bg": "#312E81",
+          "accent_pill_text": "#C7D2FE",
+          "quote_border": "#4F46E5"
+        }
+      },
+      {
+        "name": "auth_form_surface",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569",
+        "roles": {
+          "input_border": "#CBD5E1",
+          "input_focus_ring": "#4F46E5",
+          "google_btn_border": "#CBD5E1",
+          "google_btn_text": "#1E293B"
+        }
+      },
+      {
+        "name": "roadmap_card_locked",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#1E293B",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "badge_bg": "#E2E8F0",
+          "badge_text": "#334155",
+          "tag_bg": "#F1F5F9",
+          "tag_text": "#475569"
+        }
+      }
+    ],
+    "accent": "#4F46E5",
+    "on_accent": "#FFFFFF",
+    "accent_secondary": "#0284C7",
+    "on_accent_secondary": "#FFFFFF",
+    "accent_purple": "#7C3AED",
+    "on_accent_purple": "#FFFFFF"
+  },
+  "typography": {
+    "font_family_heading": "'Plus Jakarta Sans Variable', -apple-system, BlinkMacSystemFont, sans-serif",
+    "font_family_body": "'Plus Jakarta Sans Variable', -apple-system, BlinkMacSystemFont, sans-serif",
+    "font_family_mono": "'JetBrains Mono Variable', monospace",
+    "scale_px": {
+      "display": 48,
+      "h1": 36,
+      "h2": 28,
+      "h3": 20,
+      "h4": 18,
+      "body": 16,
+      "caption": 14
+    },
+    "guidelines": [
+      "Use font-semibold or font-bold with tracking-tight on all card and section titles.",
+      "Uppercase tiny tags use text-xs font-bold tracking-widest text-slate-500.",
+      "Tabular figures enabled for progress metrics (font-variant-numeric: tabular-nums) to prevent digit jumping during state changes."
+    ]
+  },
+  "entry_surfaces": {
+    "/": "Redirects authenticated users to /dashboard or unauthenticated to /login",
+    "/login": "split auth — left 45% deep indigo brand showcase (#1E1B4B) with student testimonial & features, right 55% crisp white form with Google button, email/password inputs & register link",
+    "/register": "split auth — left 45% deep indigo brand showcase (#1E1B4B) with project highlights, right 55% crisp white form with full name, email, password & signin link",
+    "/dashboard": "SaaS app shell — sticky white topbar with search + user menu, left collapsible sidebar, main scrollable panel featuring welcome greeting, 4 stat cards, 2-column layout (Upcoming tasks left, Recent activity & Learning progress right)",
+    "/subjects": "SaaS app shell — header with 'Add Subject' dialog trigger, filter search, responsive 3-column card grid with subject name, description, material count, task count & edit/delete actions",
+    "/materials": "SaaS app shell — header with PDF drag-and-drop / upload modal (max 10MB limit validation), filter by subject dropdown, document table/grid showing file name, subject tag, file size, upload date & delete action",
+    "/planner": "SaaS app shell — tasks management with pending/completed tabs, subject filter, priority pill toggles (High, Medium, Low), due date picker, quick task creator inline & full modal",
+    "/ai-tutor": "SaaS app shell — informative Phase 2 preview hero with clear 'Phase 2 - In Development' badge, feature teaser cards (24/7 Socratic Explanations, PDF Question Answering, Step-by-Step Problem Solving), waitlist notification toggle (NO fake AI interaction)",
+    "/quiz-generator": "SaaS app shell — informative Phase 2 preview hero with 'Phase 2 - In Development' badge, interactive sample quiz preview card, feature roadmap (Instant PDF-to-Quiz, Multiple Choice, Flashcards)",
+    "/analytics": "SaaS app shell — real student study metric cards computed from real stored data (subjects, completed vs pending tasks, materials uploaded), weekly study task completion bar chart via recharts, and Phase 3 preview badge for advanced AI predictive learning metrics",
+    "/settings": "SaaS app shell — profile card with student name, email, avatar selector, study preferences, data isolation statement ('Your data is isolated and encrypted'), and session sign-out"
+  },
+  "layout_and_navigation": {
+    "sidebar_spec": {
+      "width_desktop": "w-64 (256px)",
+      "position": "fixed left-0 top-0 bottom-0 z-30 border-r border-slate-200 bg-white flex flex-col justify-between",
+      "brand_header": "h-16 flex items-center gap-3 px-6 border-b border-slate-100",
+      "brand_logo": "rounded-xl bg-gradient-to-tr from-indigo-600 to-sky-500 p-2 text-white shadow-sm shadow-indigo-200",
+      "brand_title": "text-lg font-bold text-slate-900 tracking-tight with 'AI' gradient badge",
+      "nav_links": [
+        {"name": "Dashboard", "path": "/dashboard", "icon": "LayoutDashboard", "section": "main"},
+        {"name": "My Subjects", "path": "/subjects", "icon": "BookOpen", "section": "main"},
+        {"name": "Study Materials", "path": "/materials", "icon": "FileText", "section": "main"},
+        {"name": "Study Planner", "path": "/planner", "icon": "CalendarCheck", "section": "main"},
+        {"name": "AI Tutor", "path": "/ai-tutor", "icon": "Sparkles", "section": "ai_features", "badge": "Phase 2", "badge_color": "bg-indigo-50 text-indigo-700 border-indigo-200"},
+        {"name": "Quiz Generator", "path": "/quiz-generator", "icon": "HelpCircle", "section": "ai_features", "badge": "Phase 2", "badge_color": "bg-purple-50 text-purple-700 border-purple-200"},
+        {"name": "Learning Analytics", "path": "/analytics", "icon": "TrendingUp", "section": "main"},
+        {"name": "Settings", "path": "/settings", "icon": "Settings", "section": "footer"}
+      ],
+      "user_footer": "p-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50"
+    },
+    "header_spec": {
+      "height": "h-16",
+      "position": "sticky top-0 z-20 bg-white/90 backdrop-blur-md border-b border-slate-200/80 px-6 flex items-center justify-between",
+      "elements": [
+        "Mobile hamburger trigger (<Sheet> from shadcn)",
+        "Breadcrumbs / Current Page title with subtitle",
+        "Quick action button (e.g. '+ New Task' or '+ Upload Material')",
+        "User Profile quick dropdown with logout"
+      ]
+    },
+    "main_content": {
+      "padding": "p-6 sm:p-8 max-w-7xl mx-auto space-y-8 min-h-[calc(100vh-4rem)]"
+    }
+  },
+  "dashboard_cards_spec": {
+    "summary_stats_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5",
+    "cards": [
+      {
+        "id": "stat-total-subjects",
+        "title": "Total Subjects",
+        "key": "total_subjects",
+        "bg_class": "bg-white border border-slate-200/80 hover:border-indigo-300 shadow-sm",
+        "accent_badge": "bg-indigo-50 text-indigo-600",
+        "icon": "BookOpen",
+        "description": "Active enrolled modules"
+      },
+      {
+        "id": "stat-study-materials",
+        "title": "Study Materials",
+        "key": "total_materials",
+        "bg_class": "bg-white border border-slate-200/80 hover:border-sky-300 shadow-sm",
+        "accent_badge": "bg-sky-50 text-sky-600",
+        "icon": "FileText",
+        "description": "Uploaded PDFs & notes"
+      },
+      {
+        "id": "stat-pending-tasks",
+        "title": "Pending Tasks",
+        "key": "pending_tasks",
+        "bg_class": "bg-white border border-slate-200/80 hover:border-amber-300 shadow-sm",
+        "accent_badge": "bg-amber-50 text-amber-600",
+        "icon": "Clock",
+        "description": "Due for submission/review"
+      },
+      {
+        "id": "stat-completed-tasks",
+        "title": "Completed Tasks",
+        "key": "completed_tasks",
+        "bg_class": "bg-white border border-slate-200/80 hover:border-emerald-300 shadow-sm",
+        "accent_badge": "bg-emerald-50 text-emerald-600",
+        "icon": "CheckCircle2",
+        "description": "Tasks checked off"
+      }
+    ],
+    "two_column_split": {
+      "layout": "grid grid-cols-1 lg:grid-cols-12 gap-8 items-start",
+      "left_col": "lg:col-span-7 space-y-6",
+      "left_contents": [
+        "Upcoming Tasks Widget (with priority tags, subject badge, instant checkbox complete toggle)",
+        "Recent Study Materials Widget (quick download / view, timestamp formatted)"
+      ],
+      "right_col": "lg:col-span-5 space-y-6",
+      "right_contents": [
+        "Study Progress Card (computed percentage: completed_tasks / total_tasks * 100 with progress bar & subject breakdown)",
+        "Recent Activities Feed (timestamped real events like 'Uploaded PDF for CS301', 'Created Subject DBMS')",
+        "Phase 2 AI Teaser Banner ('Supercharge your study with AI Tutor - Coming in Phase 2')"
+      ]
+    }
+  },
+  "visual_enhancers": {
+    "subtle_gradients": "bg-gradient-to-r from-indigo-500 via-indigo-600 to-sky-500 used selectively on primary CTA buttons and banner headers.",
+    "borders": "1px solid #E2E8F0 on white cards with transition-colors duration-150 on hover.",
+    "shadows": "shadow-sm for default cards, shadow-md on interactive modals/dropdowns.",
+    "badges": "rounded-full px-2.5 py-0.5 text-xs font-medium border for priority (High: red, Medium: amber, Low: slate) and subjects (indigo, sky, purple, teal badges)."
+  },
+  "motion_and_microinteractions": {
+    "guidance": "Strictly follow 'Avoid excessive animations'. Keep UI instant, crisp and professional.",
+    "allowed_transitions": [
+      "transition-colors duration-150 on buttons, sidebar nav links, and table rows",
+      "transition-shadow duration-150 on card hovers",
+      "Simple modal fade-in and slide-down from standard shadcn dialog primitives"
+    ],
+    "forbidden": [
+      "No 3D canvas or heavy particles",
+      "No continuous bouncy floating elements",
+      "No slow scroll-jacking or page entrance delays",
+      "No universal 'transition: all'"
+    ]
+  },
+  "accessibility": {
+    "wcag_compliance": "WCAG 2.1 AA",
+    "data_testids_required": true,
+    "contrast_check": "All text elements meet minimum 4.5:1 contrast against their surface background.",
+    "keyboard_nav": "Full tab order through forms, sidebar links, dialogs, and task checkboxes with visible focus-visible:ring-2 focus-visible:ring-indigo-500.",
+    "aria_labels": "All icon-only buttons (like delete material, edit subject, mobile menu toggle) have descriptive aria-label attributes."
+  },
+  "image_urls": [
+    {
+      "category": "auth_hero",
+      "description": "Student studying with laptop in modern university workspace",
+      "url": "https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwc3R1ZHlpbmclMjBsYXB0b3B8ZW58MHx8fHwxNzk2MDQ0ODk0fDA&ixlib=rb-4.1.0&q=85",
+      "usage": "Auth page left visual column hero graphic / overlay with deep indigo gradient scrim"
+    },
+    {
+      "category": "library_learning",
+      "description": "University library workspace with books and students",
+      "url": "https://images.unsplash.com/photo-1553448539-f6063db586a4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwzfHxzdHVkZW50cyUyMGxlYXJuaW5nJTIwbGlicmFyeXxlbnwwfHx8fDE3OTYwNDQ4OTR8MA&ixlib=rb-4.1.0&q=85",
+      "usage": "AI Tutor and Learning Analytics roadmap preview headers"
+    }
+  ],
+  "instructions_to_main_agent": [
+    "1. THEME & CSS: Update frontend/src/index.css with @import '@fontsource-variable/plus-jakarta-sans'; @import '@fontsource-variable/jetbrains-mono'; and set --font-sans to 'Plus Jakarta Sans Variable', sans-serif and --font-heading to 'Plus Jakarta Sans Variable', sans-serif.",
+    "2. AUTHENTICATION & DATA ISOLATION: Build full auth flows (POST /api/auth/register, POST /api/auth/login, POST /api/auth/logout, GET /api/auth/me) with cookie sessions in FastAPI and lib/session.ts. Include Google Sign-In simulation button with crisp notification/handler. Ensure all backend queries filter by owner_id (user ID).",
+    "3. REAL DATA COMPUTATION: The dashboard metrics MUST be dynamically calculated from user's subjects, study materials, and tasks in MongoDB (not hardcoded static numbers).",
+    "4. STUDY MATERIALS (PDF UPLOAD): Provide clean file upload supporting PDFs up to 10MB (FastAPI python-multipart with size & mime validation). Store metadata (name, size, upload date, subject_id) and allow instant deletion and grouping by subject.",
+    "5. STUDY PLANNER: Build full CRUD for study tasks with subject selector, deadline date picker, priority selection (High, Medium, Low), and instant checkbox completion toggle with pending/completed tabs.",
+    "6. SUBJECT MANAGEMENT: CRUD operations for subjects with name, code/tag, and description, displaying linked counts for materials and tasks.",
+    "7. PHASE 1 HONESTY: AI Tutor, Quiz Generator, and Learning Analytics must be honest, beautifully designed introductory/roadmap pages explicitly explaining that AI integration is scheduled for Phase 2/3 (NO fake chat or fake quizzes).",
+    "8. TESTABILITY: Add data-testid attributes to all buttons, inputs, links, stat cards, task items, and modals (e.g., data-testid='login-email-input', data-testid='sidebar-link-dashboard', data-testid='add-subject-button', data-testid='upload-material-button', data-testid='task-checkbox-complete')."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "avoid_ai_slop": "Use clean, asymmetric dashboard widgets, crisp 1px borders, subtle light blue/purple badge highlights, and clear typography hierarchy instead of generic cards.",
+    "accessibility_first": "Every interactive element has distinct hover/focus states with visible focus rings. Form errors are rendered in semantic red (#DC2626) with descriptive text.",
+    "spacing_philosophy": "Use p-6 to p-8 inside content panels. Never compress fields or text against borders.",
+    "state_handling": "Handle loading skeletons, empty states (with friendly CTA like 'No study tasks yet. Create your first task to stay organized!'), and error toasts using sonner."
+  }
+}
